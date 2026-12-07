@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updatedISO": "2026-11-30T09:27:35.438Z",
-    "stamp": "UPDATED 30 NOV 2026 · 09:30 SGT",
-    "weekOf": "2026-11-30",
+    "updatedISO": "2026-12-07T09:26:41.385Z",
+    "stamp": "UPDATED 07 DEC 2026 · 09:30 SGT",
+    "weekOf": "2026-12-07",
     "generatedBy": "live",
     "sources": [
       "Yahoo Finance (markets)",
@@ -14,224 +14,224 @@
       "id": "spx",
       "name": "S&P 500",
       "full": "S&P 500 Index",
-      "val": "7,297.49",
+      "val": "7,297.07",
       "color": "#4D9FFF",
       "chg": {
-        "1W": 1.7,
-        "1M": -5.8,
-        "3M": -5.4,
+        "1W": 0,
+        "1M": -5.1,
+        "3M": -5.5,
         "YTD": 6.6,
-        "1Y": 7.9
+        "1Y": 6.5
       },
       "data": [
-        6084.18994140625,
-        6051.97021484375,
-        5363.35986328125,
-        6022.240234375,
-        6373.4501953125,
-        6753.72021484375,
-        6870.39990234375,
-        6798.39990234375,
-        6616.85009765625,
-        7584.31005859375,
-        7736.52001953125,
-        7666.4501953125
+        5872.16015625,
+        6117.52001953125,
+        5158.2001953125,
+        5980.8701171875,
+        6449.14990234375,
+        6671.06005859375,
+        6827.41015625,
+        6832.759765625,
+        6967.3798828125,
+        7394.2998046875,
+        7728.2001953125,
+        7765.35986328125
       ]
     },
     {
       "id": "ndx",
       "name": "NASDAQ",
       "full": "NASDAQ 100",
-      "val": "26,726.4",
+      "val": "26,895.4",
       "color": "#7A5CFF",
       "chg": {
-        "1W": 0.8,
-        "1M": -10.4,
-        "3M": -9.2,
-        "YTD": 5.8,
-        "1Y": 6.8
+        "1W": 0.6,
+        "1M": -5.4,
+        "3M": -9,
+        "YTD": 6.5,
+        "1Y": 5
       },
       "data": [
-        21763.98046875,
-        21719.259765625,
-        18690.05078125,
-        21860.80078125,
-        23526.630859375,
-        25136.619140625,
-        25692.05078125,
-        24548.689453125,
-        24202.369140625,
-        30407.810546875,
-        29733.16015625,
-        30501.560546875
+        21209.3203125,
+        22068.060546875,
+        17808.30078125,
+        21719.689453125,
+        23713.759765625,
+        24745.359375,
+        25196.73046875,
+        24687.609375,
+        25842,
+        29446.1796875,
+        29525.48046875,
+        30725.810546875
       ]
     },
     {
       "id": "sti",
       "name": "STI",
       "full": "Straits Times Index",
-      "val": "4,991.77",
+      "val": "4,940.37",
       "color": "#2EE6C8",
       "chg": {
-        "1W": 0.8,
-        "1M": -7.5,
-        "3M": -12.6,
-        "YTD": 7.4,
-        "1Y": 10.7
+        "1W": -1,
+        "1M": -6.7,
+        "3M": -14.3,
+        "YTD": 6.3,
+        "1Y": 8.9
       },
       "data": [
-        3821.030029296875,
-        3904.85009765625,
-        3662.449951171875,
-        3930.639892578125,
-        4272.759765625,
-        4440.5,
-        4507.080078125,
-        4975.8701171875,
-        4996.0498046875,
-        5023.25,
-        5581.3701171875,
-        5634.81982421875
+        3752.330078125,
+        3927.75,
+        3831.919921875,
+        3904.300048828125,
+        4219.5400390625,
+        4356.2001953125,
+        4589.169921875,
+        5016.759765625,
+        5021.2001953125,
+        5116.85986328125,
+        5720.0498046875,
+        5401.89013671875
       ]
     },
     {
       "id": "nky",
       "name": "NIKKEI",
       "full": "Nikkei 225",
-      "val": "60,070.8",
+      "val": "59,623.4",
       "color": "#FF4D8F",
       "chg": {
-        "1W": 6.4,
-        "1M": -6.1,
-        "3M": -8.8,
-        "YTD": 19.3,
-        "1Y": 17.1
+        "1W": -0.7,
+        "1M": -2.4,
+        "3M": -10,
+        "YTD": 18.4,
+        "1Y": 19.7
       },
       "data": [
-        39091.171875,
-        38787.01953125,
-        31714.029296875,
-        38088.5703125,
-        40549.5390625,
-        45769.5,
-        49864.6796875,
-        54720.66015625,
-        53123.48828125,
-        67470.6875,
-        64362.01953125,
-        68956.71875
+        39470.44140625,
+        39174.25,
+        33920.3984375,
+        38311.328125,
+        43274.671875,
+        48088.80078125,
+        50602.80078125,
+        57650.5390625,
+        56924.109375,
+        64217.26953125,
+        65606.7109375,
+        69042.109375
       ]
     },
     {
       "id": "us10",
       "name": "US 10Y",
       "full": "US 10-Year Yield",
-      "val": "4.94%",
+      "val": "5.02%",
       "color": "#5E7CE2",
       "chg": {
-        "1W": -2.3,
-        "1M": -2.2,
-        "3M": 4.6,
-        "YTD": 18.6,
-        "1Y": 23.3
+        "1W": 1.7,
+        "1M": 2.6,
+        "3M": 5,
+        "YTD": 20.6,
+        "1Y": 23.8
       },
       "data": [
-        4.270999908447266,
-        4.63700008392334,
-        4.493000030517578,
-        4.4120001792907715,
-        4.2729997634887695,
-        4.129000186920166,
-        4.138999938964844,
-        4.210000038146973,
-        4.3429999351501465,
-        4.4770002365112305,
-        4.626999855041504,
-        5.236999988555908
+        4.49399995803833,
+        4.5,
+        4.40500020980835,
+        4.396999835968018,
+        4.341000080108643,
+        4.046000003814697,
+        4.193999767303467,
+        4.104000091552734,
+        4.25600004196167,
+        4.4629998207092285,
+        4.684000015258789,
+        5.230999946594238
       ]
     },
     {
       "id": "sgd",
       "name": "USD/SGD",
       "full": "USD / Sing Dollar",
-      "val": "1.2900",
+      "val": "1.2930",
       "color": "#C36BFF",
       "chg": {
-        "1W": 0,
-        "1M": 0.8,
-        "3M": 1.3,
-        "YTD": 0.5,
-        "1Y": -0.6
+        "1W": 0.2,
+        "1M": 1.2,
+        "3M": 2.3,
+        "YTD": 0.7,
+        "1Y": 0.3
       },
       "data": [
         1.3411799669265747,
-        1.351789951324463,
-        1.3439199924468994,
-        1.2890199422836304,
-        1.288390040397644,
-        1.287660002708435,
-        1.2964799404144287,
-        1.2716100215911865,
-        1.2848999500274658,
-        1.2798000574111938,
-        1.2811199426651,
-        1.2778799533843994
+        1.350160002708435,
+        1.3522299528121948,
+        1.286020040512085,
+        1.2850500345230103,
+        1.2955199480056763,
+        1.2975399494171143,
+        1.2658900022506714,
+        1.2732900381088257,
+        1.2873899936676025,
+        1.2786200046539307,
+        1.2796499729156494
       ]
     },
     {
       "id": "gold",
       "name": "GOLD",
       "full": "Gold USD/oz",
-      "val": "3,683.60",
+      "val": "3,818.20",
       "color": "#F5C558",
       "chg": {
-        "1W": 4.8,
-        "1M": -8.6,
-        "3M": -17.8,
-        "YTD": -15.1,
-        "1Y": -11.6
+        "1W": 4.2,
+        "1M": -7.2,
+        "3M": -14,
+        "YTD": -12,
+        "1Y": -10
       },
       "data": [
-        2670,
-        2900.699951171875,
-        3240.39990234375,
-        3452.800048828125,
-        3399,
-        3972.60009765625,
-        4217.7001953125,
-        4979.7998046875,
-        4777.2001953125,
-        4365.2998046875,
-        4305.2001953125,
-        4162.2998046875
+        2628.199951171875,
+        2963.199951171875,
+        3294.10009765625,
+        3395,
+        3358.699951171875,
+        4304.60009765625,
+        4335.2001953125,
+        5046.2998046875,
+        4823.60009765625,
+        4238.7998046875,
+        4467.5,
+        4216.2998046875
       ]
     },
     {
       "id": "brent",
       "name": "BRENT",
       "full": "Brent Crude USD/bbl",
-      "val": "91.67",
+      "val": "93.07",
       "color": "#FF5A5A",
       "chg": {
-        "1W": -1,
-        "1M": -20.2,
-        "3M": 1.3,
-        "YTD": 50.6,
-        "1Y": 45.2
+        "1W": -2.7,
+        "1M": -5.3,
+        "3M": -5,
+        "YTD": 52.9,
+        "1Y": 47.1
       },
       "data": [
-        73.91000366210938,
-        74.73999786376953,
-        64.66999816894531,
-        74.2300033569336,
+        72.62999725341797,
+        74.77999877929688,
         66.12000274658203,
-        65.22000122070312,
-        62.4900016784668,
-        68.05000305175781,
-        94.75,
-        93.08999633789062,
-        79.44999694824219,
-        102.25
+        71.4800033569336,
+        65.79000091552734,
+        61.060001373291016,
+        60.560001373291016,
+        67.75,
+        94.93000030517578,
+        87.33000183105469,
+        88.9800033569336,
+        104.72000122070312
       ]
     }
   ],
@@ -244,14 +244,14 @@
       "x": 50,
       "y": 50,
       "chg": {
-        "1W": -0.3,
-        "1M": -16.2,
-        "3M": -13.8,
-        "YTD": 11.2,
-        "1Y": 14.2,
-        "5Y": 125.8,
-        "10Y": 428.2,
-        "MAX": 891.7
+        "1W": 0.4,
+        "1M": -8.9,
+        "3M": -14.1,
+        "YTD": 11.7,
+        "1Y": 10.9,
+        "5Y": 123.5,
+        "10Y": 425.9,
+        "MAX": 908
       }
     },
     {
@@ -262,14 +262,14 @@
       "x": 23,
       "y": 29,
       "chg": {
-        "1W": 2.8,
-        "1M": 1.8,
-        "3M": -1.6,
-        "YTD": 4.4,
-        "1Y": 8.8,
-        "5Y": 65.7,
-        "10Y": 156.8,
-        "MAX": 392.8
+        "1W": -1.2,
+        "1M": -4.6,
+        "3M": -2.8,
+        "YTD": 3.1,
+        "1Y": 5.4,
+        "5Y": 66.3,
+        "10Y": 155.6,
+        "MAX": 392.1
       }
     },
     {
@@ -280,14 +280,14 @@
       "x": 77,
       "y": 25,
       "chg": {
-        "1W": 3.8,
-        "1M": 2.5,
-        "3M": 7.6,
-        "YTD": 19,
-        "1Y": 16,
-        "5Y": 40.8,
-        "10Y": 102,
-        "MAX": 431.9
+        "1W": 0.6,
+        "1M": -2.3,
+        "3M": 8.1,
+        "YTD": 19.8,
+        "1Y": 19.5,
+        "5Y": 41.1,
+        "10Y": 100.7,
+        "MAX": 424.7
       }
     },
     {
@@ -298,14 +298,14 @@
       "x": 13,
       "y": 57,
       "chg": {
-        "1W": 3.5,
-        "1M": 4,
-        "3M": 2.4,
+        "1W": 0,
+        "1M": -1.9,
+        "3M": 4.4,
         "YTD": 0.5,
-        "1Y": 2.8,
-        "5Y": 68.2,
-        "10Y": 215.8,
-        "MAX": 520
+        "1Y": 0.4,
+        "5Y": 67.1,
+        "10Y": 218.9,
+        "MAX": 513.1
       }
     },
     {
@@ -316,14 +316,14 @@
       "x": 87,
       "y": 52,
       "chg": {
-        "1W": 4.6,
-        "1M": 4.2,
-        "3M": -4.9,
-        "YTD": -8.7,
-        "1Y": -6,
-        "5Y": 83.9,
-        "10Y": 154,
-        "MAX": 299.8
+        "1W": 0.5,
+        "1M": 2.9,
+        "3M": -3.6,
+        "YTD": -8.2,
+        "1Y": -6.2,
+        "5Y": 82.6,
+        "10Y": 156,
+        "MAX": 294.7
       }
     },
     {
@@ -334,14 +334,14 @@
       "x": 28,
       "y": 80,
       "chg": {
-        "1W": 2.6,
-        "1M": -1.7,
-        "3M": -6.5,
-        "YTD": 6.7,
-        "1Y": 9,
-        "5Y": 51.7,
-        "10Y": 140.1,
-        "MAX": 337.1
+        "1W": 3.1,
+        "1M": 0.7,
+        "3M": -2.6,
+        "YTD": 10,
+        "1Y": 10.7,
+        "5Y": 51.5,
+        "10Y": 138.5,
+        "MAX": 332
       }
     },
     {
@@ -352,14 +352,14 @@
       "x": 68,
       "y": 82,
       "chg": {
-        "1W": 3.1,
-        "1M": 6.7,
-        "3M": 8.5,
-        "YTD": 19.3,
-        "1Y": 18.7,
-        "5Y": 24.7,
-        "10Y": 82,
-        "MAX": 329.3
+        "1W": -0.1,
+        "1M": 0.7,
+        "3M": 9.5,
+        "YTD": 19.2,
+        "1Y": 17.5,
+        "5Y": 24.3,
+        "10Y": 83.5,
+        "MAX": 333.9
       }
     },
     {
@@ -370,14 +370,14 @@
       "x": 46,
       "y": 11,
       "chg": {
-        "1W": 1.3,
-        "1M": -9.9,
-        "3M": -1.6,
-        "YTD": 37.9,
-        "1Y": 39.2,
-        "5Y": 41,
-        "10Y": 19.7,
-        "MAX": 180.2
+        "1W": 2,
+        "1M": -1,
+        "3M": -1.8,
+        "YTD": 40.7,
+        "1Y": 37,
+        "5Y": 40.4,
+        "10Y": 20,
+        "MAX": 180.8
       }
     },
     {
@@ -388,14 +388,14 @@
       "x": 91,
       "y": 78,
       "chg": {
-        "1W": 1.7,
-        "1M": 2.9,
-        "3M": 2.3,
-        "YTD": 2.4,
-        "1Y": -1.5,
+        "1W": 1.6,
+        "1M": 1.8,
+        "3M": 3.1,
+        "YTD": 4,
+        "1Y": 1.4,
         "5Y": 23.9,
-        "10Y": 69.6,
-        "MAX": 238.6
+        "10Y": 69.2,
+        "MAX": 239.5
       }
     },
     {
@@ -406,14 +406,14 @@
       "x": 8,
       "y": 81,
       "chg": {
-        "1W": 2.9,
-        "1M": 4.8,
-        "3M": -0.8,
-        "YTD": 9.4,
-        "1Y": 6.9,
-        "5Y": 9,
-        "10Y": 44.1,
-        "MAX": 213.1
+        "1W": 0.5,
+        "1M": -1.7,
+        "3M": 1,
+        "YTD": 9.9,
+        "1Y": 8,
+        "5Y": 8.9,
+        "10Y": 43.9,
+        "MAX": 210.1
       }
     },
     {
@@ -424,14 +424,14 @@
       "x": 49,
       "y": 92,
       "chg": {
-        "1W": 5.5,
-        "1M": 0.6,
-        "3M": -1.9,
-        "YTD": 15,
-        "1Y": 18.8,
-        "5Y": 36.1,
-        "10Y": 72.2,
-        "MAX": 223.4
+        "1W": 0.8,
+        "1M": -2.4,
+        "3M": 0.3,
+        "YTD": 16,
+        "1Y": 18.2,
+        "5Y": 36,
+        "10Y": 71.3,
+        "MAX": 225.7
       }
     }
   ],
@@ -439,68 +439,68 @@
     {
       "name": "CPI (YOY)",
       "val": "2.4%",
-      "chg": -0.06,
+      "chg": -0.09,
       "chgTxt": "▼ 0.2pp vs prior",
       "good": true,
       "flag": "COOLING",
       "spark": [
-        64,
+        65,
+        53,
         54,
-        55,
         53,
         48,
         39,
         46,
         40,
-        37,
+        38,
         42,
-        36,
-        34
+        37,
+        33
       ],
       "note": "Inflation keeps drifting toward target — the main reason rate cuts stay on the table."
     },
     {
       "name": "CORE CPI (YOY)",
       "val": "2.8%",
-      "chg": -0.16,
+      "chg": -0.06,
       "chgTxt": "▼ 0.1pp vs prior",
       "good": true,
       "flag": "STICKY",
       "spark": [
-        46,
+        47,
         54,
         46,
         48,
-        44,
         43,
-        46,
-        48,
+        42,
         47,
+        48,
         46,
         45,
-        45
+        44,
+        44
       ],
       "note": "Strips out food and energy. Falling more slowly — this is what central banks watch."
     },
     {
       "name": "VIX",
       "val": "14.2",
-      "chg": -0.91,
+      "chg": -0.96,
       "chgTxt": "▼ 1.1 this week",
       "good": true,
       "flag": "CALM",
       "spark": [
-        41,
-        58,
-        53,
+        42,
+        59,
+        54,
         61,
-        40,
-        43,
-        37,
-        48,
-        34,
-        36,
+        41,
+        44,
         38,
+        48,
+        33,
+        37,
+        37,
         27
       ],
       "note": "The market's \"fear gauge\". Below 15 signals unusually calm, complacent markets."
@@ -508,21 +508,21 @@
     {
       "name": "UNEMPLOYMENT",
       "val": "4.1%",
-      "chg": -0.29,
+      "chg": -0.27,
       "chgTxt": "▲ 0.1pp vs prior",
       "good": false,
       "flag": "WATCH",
       "spark": [
-        30,
+        31,
+        28,
         29,
         29,
-        30,
         28,
         32,
-        32,
-        42,
-        37,
         33,
+        43,
+        36,
+        34,
         40,
         36
       ],
@@ -531,67 +531,67 @@
     {
       "name": "PMI (MFG)",
       "val": "50.9",
-      "chg": 0.91,
+      "chg": 0.94,
       "chgTxt": "▲ 0.6 vs prior",
       "good": true,
       "flag": "EXPANSION",
       "spark": [
         46,
         45,
-        47,
+        48,
         45,
-        45,
+        46,
         51,
-        45,
+        44,
+        48,
+        51,
         47,
-        51,
-        47,
-        51,
-        52
+        52,
+        51
       ],
       "note": "Above 50 = factories expanding. Just crossed back into growth territory."
     },
     {
       "name": "FED FUNDS",
       "val": "3.75–4.00%",
-      "chg": -0.01,
+      "chg": 0.05,
       "chgTxt": "▼ 25bp last meeting",
       "good": true,
       "flag": "EASING",
       "spark": [
-        71,
-        77,
-        74,
+        72,
+        78,
+        75,
         67,
         68,
         61,
-        64,
         63,
-        60,
-        64,
+        63,
+        59,
+        63,
         54,
-        56
+        55
       ],
       "note": "The anchor for global borrowing costs. Two more cuts priced in for 2026."
     },
     {
       "name": "US GDP (QOQ)",
       "val": "2.3%",
-      "chg": 0.22,
+      "chg": 0.19,
       "chgTxt": "▲ 0.2pp vs prior",
       "good": true,
       "flag": "SOLID",
       "spark": [
-        42,
-        39,
+        43,
+        38,
         35,
-        45,
+        46,
         49,
         51,
         53,
-        43,
         42,
-        49,
+        42,
+        50,
         46,
         51
       ],
@@ -600,22 +600,22 @@
     {
       "name": "SG CPI (YOY)",
       "val": "1.9%",
-      "chg": -0.58,
+      "chg": -0.66,
       "chgTxt": "▼ 0.3pp vs prior",
       "good": true,
       "flag": "COOLING",
       "spark": [
-        46,
-        49,
+        45,
+        48,
+        53,
         53,
         54,
-        54,
         39,
-        46,
-        40,
+        47,
+        41,
         38,
-        42,
-        39,
+        41,
+        40,
         33
       ],
       "note": "Singapore inflation back below 2% — deposit rates now roughly keep pace with prices."
@@ -627,9 +627,9 @@
       "short": "Regional Equity",
       "risk": "HIGHER RISK",
       "lvl": 2,
-      "nav": "S$6.13",
+      "nav": "S$6.15",
       "size": "S$1.9B",
-      "ytd": 14.2,
+      "ytd": 14.6,
       "about": "Asia ex-Japan equities — the region's biggest banks, chipmakers and internet platforms in one fund.",
       "commentary": "The manager stays overweight Asian tech hardware and Singapore banks, arguing the AI supply chain runs through Taiwan and Korea while SG banks pay you to wait. China exposure was trimmed last quarter on property-sector caution.",
       "alloc": [
@@ -695,19 +695,19 @@
       "returns": [
         [
           "1Y",
-          10.8
+          10.7
         ],
         [
           "YTD",
-          8.8
+          9
         ],
         [
           "3Y (p.a.)",
-          6.6
+          6.8
         ],
         [
           "5Y (p.a.)",
-          7.6
+          7.3
         ],
         [
           "10Y (p.a.)",
@@ -715,7 +715,7 @@
         ],
         [
           "MAX (p.a.)",
-          6.1
+          6.6
         ]
       ]
     },
@@ -724,9 +724,9 @@
       "short": "Growth",
       "risk": "HIGHER RISK",
       "lvl": 2,
-      "nav": "S$3.14",
+      "nav": "S$3.12",
       "size": "S$1.1B",
-      "ytd": 7.8,
+      "ytd": 7,
       "about": "Singapore-centred equities with some regional exposure — heavy on the local banks and blue chips.",
       "commentary": "Positioning leans hard into the three local banks, which benefit from still-high net interest margins even as rates ease. The manager flags REITs as the recovery trade if MAS eases alongside the Fed.",
       "alloc": [
@@ -793,23 +793,23 @@
       "returns": [
         [
           "1Y",
-          7.3
+          7.7
         ],
         [
           "YTD",
-          8.1
+          7.7
         ],
         [
           "3Y (p.a.)",
-          3.5
+          3.3
         ],
         [
           "5Y (p.a.)",
-          6.4
+          6.1
         ],
         [
           "10Y (p.a.)",
-          6.5
+          6.2
         ],
         [
           "MAX (p.a.)",
@@ -822,9 +822,9 @@
       "short": "Acorns of Asia",
       "risk": "MEDIUM RISK",
       "lvl": 1,
-      "nav": "S$2.94",
+      "nav": "S$2.96",
       "size": "S$2.4B",
-      "ytd": 5.5,
+      "ytd": 6.1,
       "about": "A balanced fund — Asian equities for growth, Singapore bonds for stability, in roughly a 60/40 split.",
       "commentary": "With SG yields drifting lower, the bond sleeve has been extending duration to lock in coupons. On the equity side the fund added Indian financials, funded by trimming Hong Kong.",
       "alloc": [
@@ -895,23 +895,23 @@
       "returns": [
         [
           "1Y",
-          7.1
+          6.7
         ],
         [
           "YTD",
-          8.2
+          8.5
         ],
         [
           "3Y (p.a.)",
-          3.5
+          3.3
         ],
         [
           "5Y (p.a.)",
-          7.4
+          7.7
         ],
         [
           "10Y (p.a.)",
-          2.9
+          2.4
         ],
         [
           "MAX (p.a.)",
@@ -924,9 +924,9 @@
       "short": "Global Tech",
       "risk": "HIGHER RISK",
       "lvl": 2,
-      "nav": "S$4.81",
+      "nav": "S$4.80",
       "size": "S$800M",
-      "ytd": 16.8,
+      "ytd": 16.6,
       "about": "Global technology equities — the AI, cloud and semiconductor names driving most of this cycle's returns.",
       "commentary": "The manager's view: AI capex is broadening from chips to software and power infrastructure, so the fund is rotating some NVIDIA gains into data-centre and enterprise-software names. Valuation is the stated top risk.",
       "alloc": [
@@ -988,27 +988,27 @@
       "returns": [
         [
           "1Y",
-          18.1
+          18.2
         ],
         [
           "YTD",
-          16.7
+          16.4
         ],
         [
           "3Y (p.a.)",
-          14.2
+          14
         ],
         [
           "5Y (p.a.)",
-          11.8
+          11.9
         ],
         [
           "10Y (p.a.)",
-          14.2
+          14.3
         ],
         [
           "MAX (p.a.)",
-          11.1
+          10.9
         ]
       ]
     },
@@ -1017,9 +1017,9 @@
       "short": "Greater China",
       "risk": "HIGHER RISK",
       "lvl": 2,
-      "nav": "S$2.39",
+      "nav": "S$2.41",
       "size": "S$650M",
-      "ytd": 4.8,
+      "ytd": 5.5,
       "about": "Equities across China, Hong Kong and Taiwan — internet platforms, chipmakers and consumer names.",
       "commentary": "The manager sees China as cheap but needing a catalyst — stimulus follow-through or an earnings turn. Taiwan tech remains the fund's engine while mainland consumer exposure is kept selective.",
       "alloc": [
@@ -1077,27 +1077,27 @@
       "returns": [
         [
           "1Y",
-          5.4
+          5
         ],
         [
           "YTD",
-          5.9
+          6
         ],
         [
           "3Y (p.a.)",
-          -4.8
+          -4.6
         ],
         [
           "5Y (p.a.)",
-          3.8
+          3.7
         ],
         [
           "10Y (p.a.)",
-          2.8
+          3
         ],
         [
           "MAX (p.a.)",
-          5.4
+          5.2
         ]
       ]
     },
@@ -1106,9 +1106,9 @@
       "short": "Global Balanced",
       "risk": "MEDIUM RISK",
       "lvl": 1,
-      "nav": "S$1.87",
+      "nav": "S$1.86",
       "size": "S$540M",
-      "ytd": 5.2,
+      "ytd": 4.9,
       "about": "A diversified global mix — developed-market equities balanced with investment-grade bonds.",
       "commentary": "The fund runs slightly overweight equities versus its benchmark, on the soft-landing view. Within bonds it prefers investment-grade credit to treasuries for the extra yield while defaults stay low.",
       "alloc": [
@@ -1175,7 +1175,7 @@
       "returns": [
         [
           "1Y",
-          9.9
+          10.4
         ],
         [
           "YTD",
@@ -1183,7 +1183,7 @@
         ],
         [
           "3Y (p.a.)",
-          5.2
+          5.7
         ],
         [
           "5Y (p.a.)",
@@ -1191,11 +1191,11 @@
         ],
         [
           "10Y (p.a.)",
-          2.6
+          2.2
         ],
         [
           "MAX (p.a.)",
-          4.4
+          4.5
         ]
       ]
     },
@@ -1206,7 +1206,7 @@
       "lvl": 2,
       "nav": "S$1.44",
       "size": "S$420M",
-      "ytd": 7.4,
+      "ytd": 7.5,
       "about": "Equities across the developing world — Asia, Latin America and EMEA growth markets.",
       "commentary": "A weaker dollar is the manager's core thesis: it historically unlocks EM outperformance. India and Brazil are the preferred overweights; China is held near benchmark until earnings stabilise.",
       "alloc": [
@@ -1272,19 +1272,19 @@
       "returns": [
         [
           "1Y",
-          10.8
+          11
         ],
         [
           "YTD",
-          6.3
+          6.4
         ],
         [
           "3Y (p.a.)",
-          4.2
+          3.8
         ],
         [
           "5Y (p.a.)",
-          3.5
+          3.8
         ],
         [
           "10Y (p.a.)",
@@ -1292,7 +1292,7 @@
         ],
         [
           "MAX (p.a.)",
-          4.5
+          4.1
         ]
       ]
     },
@@ -1301,9 +1301,9 @@
       "short": "Health Care",
       "risk": "HIGHER RISK",
       "lvl": 2,
-      "nav": "S$3.06",
+      "nav": "S$3.04",
       "size": "S$380M",
-      "ytd": 3.1,
+      "ytd": 2.3,
       "about": "Global healthcare — pharma, biotech, medical devices and insurers.",
       "commentary": "GLP-1 drugs remain the dominant theme; the fund holds both major makers. The manager argues ageing demographics make healthcare the most durable demand story outside of tech.",
       "alloc": [
@@ -1365,19 +1365,19 @@
         ],
         [
           "YTD",
-          2.2
+          2.4
         ],
         [
           "3Y (p.a.)",
-          5
+          4.6
         ],
         [
           "5Y (p.a.)",
-          7.4
+          7.5
         ],
         [
           "10Y (p.a.)",
-          7
+          7.5
         ],
         [
           "MAX (p.a.)",
@@ -1390,9 +1390,9 @@
       "short": "Regional Bonds",
       "risk": "LOWER RISK",
       "lvl": 0,
-      "nav": "S$2.27",
+      "nav": "S$2.29",
       "size": "S$1.5B",
-      "ytd": 5.7,
+      "ytd": 6.4,
       "about": "Singapore and Asian investment-grade bonds — the defensive anchor of a portfolio.",
       "commentary": "With the Fed easing, the manager has extended duration to capture price gains as yields fall. SGD-denominated credit is favoured for stability; no high-yield exposure.",
       "alloc": [
@@ -1454,11 +1454,11 @@
       "returns": [
         [
           "1Y",
-          5.9
+          6
         ],
         [
           "YTD",
-          5.7
+          6.2
         ],
         [
           "3Y (p.a.)",
@@ -1466,15 +1466,15 @@
         ],
         [
           "5Y (p.a.)",
-          2.6
+          3
         ],
         [
           "10Y (p.a.)",
-          1.4
+          1.5
         ],
         [
           "MAX (p.a.)",
-          2.1
+          1.7
         ]
       ]
     },
@@ -1483,9 +1483,9 @@
       "short": "Money Market",
       "risk": "LOWER RISK",
       "lvl": 0,
-      "nav": "S$1.35",
+      "nav": "S$1.36",
       "size": "S$900M",
-      "ytd": -0.5,
+      "ytd": 0,
       "about": "Short-term SGD deposits and bills — capital preservation and liquidity, not growth.",
       "commentary": "Yields are drifting down with global rates — the manager is clear this is parking money, not growing it. Its role is dry powder and near-term spending needs.",
       "alloc": [
@@ -1522,27 +1522,27 @@
       "returns": [
         [
           "1Y",
-          3.6
+          4.1
         ],
         [
           "YTD",
-          -0.4
+          -0.6
         ],
         [
           "3Y (p.a.)",
-          5.9
+          6.4
         ],
         [
           "5Y (p.a.)",
-          2
+          1.9
         ],
         [
           "10Y (p.a.)",
-          0.2
+          -0.1
         ],
         [
           "MAX (p.a.)",
-          3.2
+          2.8
         ]
       ]
     },
@@ -1551,9 +1551,9 @@
       "short": "Elite Adventurous",
       "risk": "HIGHER RISK",
       "lvl": 2,
-      "nav": "S$1.58",
+      "nav": "S$1.57",
       "size": "S$1.2B",
-      "ytd": 11.1,
+      "ytd": 10.7,
       "about": "A fully-managed global portfolio at the aggressive end — near-100% equities across regions.",
       "commentary": "The multi-manager team keeps a structural US overweight but has been adding Asia and Europe on valuation grounds. Designed as a one-fund solution for long horizons.",
       "alloc": [
@@ -1615,27 +1615,27 @@
       "returns": [
         [
           "1Y",
-          14.4
+          13.9
         ],
         [
           "YTD",
-          8.7
+          8.6
         ],
         [
           "3Y (p.a.)",
-          9.5
+          9.8
         ],
         [
           "5Y (p.a.)",
-          7.1
+          6.8
         ],
         [
           "10Y (p.a.)",
-          8.5
+          9
         ],
         [
           "MAX (p.a.)",
-          8.8
+          8.4
         ]
       ]
     },
@@ -1644,9 +1644,9 @@
       "short": "Elite Balanced",
       "risk": "MEDIUM RISK",
       "lvl": 1,
-      "nav": "S$1.33",
+      "nav": "S$1.34",
       "size": "S$1.6B",
-      "ytd": 5.2,
+      "ytd": 5.7,
       "about": "A fully-managed global portfolio in the middle of the risk spectrum — roughly 60/40 equities to bonds.",
       "commentary": "The team's base case is a soft landing: equities modestly overweight, bond duration neutral. They stress the 60/40 mix is back to working now that bonds pay real yields again.",
       "alloc": [
@@ -1713,27 +1713,27 @@
       "returns": [
         [
           "1Y",
-          7
+          6.5
         ],
         [
           "YTD",
-          7.5
+          7.7
         ],
         [
           "3Y (p.a.)",
-          5.3
+          5.6
         ],
         [
           "5Y (p.a.)",
-          6.3
+          6.1
         ],
         [
           "10Y (p.a.)",
-          5.2
+          5.6
         ],
         [
           "MAX (p.a.)",
-          4.1
+          3.9
         ]
       ]
     }
